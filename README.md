@@ -1,7 +1,8 @@
-# Support-Vector-Machines
+# Support Vector Machines
 
-**I just started to learn**
+Course practice notebooks from my 2023 self-study of applied machine learning in Python.
 
-Support Vector Machines (SVM) is a powerful supervised machine learning algorithm that finds an optimal hyperplane to separate and classify data points into different classes.
+- **Breast cancer data:** support vector classifier tuned with GridSearchCV over C and gamma (weighted F1 0.95).
+- **Iris flowers:** multi-class SVM with grid search (weighted F1 0.98).
 
-first take a look at the folder 2 , and then go through the folder 3 for more information and exercise
+**Tools:** Python, pandas, Seaborn, scikit-learn
